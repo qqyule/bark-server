@@ -2,7 +2,7 @@
 
 module github.com/finb/bark-server/v2
 
-go 1.17
+go 1.22
 
 require (
 	github.com/go-sql-driver/mysql v1.7.1
@@ -17,7 +17,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.2 // indirect
 	github.com/golang-jwt/jwt/v4 v4.4.1 // indirect
 	github.com/google/uuid v1.5.0 // indirect
