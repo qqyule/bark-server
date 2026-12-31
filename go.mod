@@ -2,7 +2,7 @@
 
 module github.com/finb/bark-server/v2
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/go-sql-driver/mysql v1.7.1
@@ -37,5 +37,5 @@ require (
 	go.uber.org/multierr v1.7.0 // indirect
 	go.uber.org/zap v1.20.0 // indirect
 	golang.org/x/sys v0.16.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
